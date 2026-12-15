@@ -1,7 +1,7 @@
 # SUMO
 Scripts used to generate figures for the Paramecium SUMO manuscript
 
-```
+```text
 |-- gDNA
 |   |-- IES
 |   |   |-- IES_retention_score.R
